@@ -2,10 +2,10 @@
 Règle : une valeur sans source reste absente (elle s'affiche « à trouver »)."""
 import json, re, os
 P='https://patrimoine.bourgognefranchecomte.fr/'
-D=lambda n:[f'Inventaire du patrimoine, dossier {n}',P+'dossier/pdf/'+n]
+D=lambda n:[f'Inventaire du patrimoine, dossier {n}','https://pop.culture.gouv.fr/notice/palissy/'+n]
 F=lambda f,t:[t,P+'documents/'+f]
-VC=[ 'Inventaire du patrimoine, dossier IM25005350',P+'dossiers-inventaire/mecanisme-dhorloge-mouvement-de-montre-mecanique-cupillard-vc-233']
-G140=['Inventaire du patrimoine, dossier IM25005284','https://gertrude-d.bourgognefranchecomte.fr/dossier/pdf/cdc97703-1142-4715-8782-1a15813b919d/mecanisme-d-horloge-mouvement-de-montre-mecanique-france-ebauches-fe-140.pdf']
+VC=[ 'Inventaire du patrimoine, dossier IM25005350','https://pop.culture.gouv.fr/notice/palissy/IM25005350']
+G140=['Inventaire du patrimoine, dossier IM25005284','https://pop.culture.gouv.fr/notice/palissy/IM25005284']
 f36=F('FE_3600_3601_3602.pdf','Fiche technique France Ébauches 3600, 3601, 3602')
 f361=F('FE_3610_3611_3612.pdf','Fiche technique France Ébauches 3610, 3611, 3612')
 f46=F('FE_4601_4602_4611_4612.pdf','Bulletin France Ébauches n° 22, février 1977')

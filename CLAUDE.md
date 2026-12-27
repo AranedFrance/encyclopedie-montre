@@ -34,7 +34,7 @@ Site personnel d'Arnaud, consultable par lui seul. But : la liste des mouvements
 - Ne pas recopier la base Ranfft. Les images de l'Inventaire du patrimoine sont soumises à autorisation : mettre un lien, ne pas les reprendre.
 
 ## Sources utiles
-- Inventaire du patrimoine de Bourgogne-Franche-Comté (la plus fiable) : dossiers `https://patrimoine.bourgognefranchecomte.fr/dossier/pdf/IM250053xx`, fiches des fabricants dans `/documents/`.
+- Inventaire du patrimoine de Bourgogne-Franche-Comté (la plus fiable) : dossiers de mouvements `https://pop.culture.gouv.fr/notice/palissy/IM250053xx`, dossiers d'usines `https://pop.culture.gouv.fr/notice/merimee/IA2500xxxx`, fiches des fabricants dans `https://patrimoine.bourgognefranchecomte.fr/documents/`. Les anciennes adresses `/dossier/pdf/` ne marchent plus (constaté le 27/12/2026).
 - Lorsa : 17jewels.info et watch-movements-archive.com, tenus par des passionnés. Aucune fiche d'origine trouvée en ligne.
 
 ## Reste à faire
