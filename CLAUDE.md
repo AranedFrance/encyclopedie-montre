@@ -1,6 +1,6 @@
 # Encyclopédie des mouvements de montres historiques
 
-Site personnel d'Arnaud, consultable par lui seul. But : la liste des mouvements année par année avec les montres équipées, puis pour chaque mouvement le schéma d'assemblage, la liste des pièces et leurs dimensions. Priorité à la France et à la Savoie, avant les grands calibres mondiaux. Répondre en français, sur un ton factuel.
+Site personnel d'Arnaud. But : la liste des mouvements année par année avec les montres équipées, puis pour chaque mouvement le schéma d'assemblage, la liste des pièces et leurs dimensions. Priorité à la France et à la Savoie, avant les grands calibres mondiaux. Répondre en français, sur un ton factuel.
 
 ## Commandes
 - Site : `python serveur.py` (Windows : `py serveur.py`), puis http://localhost:8000. Python 3.8+, aucune dépendance. Autre port : `python serveur.py 8001`.
@@ -30,7 +30,8 @@ Site personnel d'Arnaud, consultable par lui seul. But : la liste des mouvements
 - Les scans de fiches techniques sont souvent décalés : ne reprendre une cote que si le chiffre et son libellé vont ensemble sans doute possible.
 - Ne pas renommer un `id` de calibre ni un numéro de pièce : les ajouts d'Arnaud y sont rattachés.
 - Ne pas modifier ni effacer `ajouts/` sans son accord.
-- Ne pas mettre le site en ligne sans son accord. GitHub Pages est public, même depuis un dépôt privé.
+- Site en ligne depuis le 27/12/2026, avec l'accord d'Arnaud : https://aranedfrance.github.io/encyclopedie-montre/ (consultation seule). Dépôt public `AranedFrance/encyclopedie-montre` ; chaque push qui touche `site/` publie. Garder la balise `noindex` : pas de référencement.
+- `ajouts/` est exclu de git : ne pas l'envoyer sur GitHub sans son accord. Rien de privé dans le dépôt.
 - Ne pas recopier la base Ranfft. Les images de l'Inventaire du patrimoine sont soumises à autorisation : mettre un lien, ne pas les reprendre.
 
 ## Sources utiles

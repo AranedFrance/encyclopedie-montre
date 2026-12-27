@@ -6,7 +6,7 @@
 
 Sans Claude Code : `python serveur.py` (ou `py serveur.py` sous Windows), puis ouvrez http://localhost:8000. Il faut Python 3.8 ou plus récent, sans rien d'autre à installer.
 
-Le site reste sur votre ordinateur. Vos ajouts sont dans `ajouts/` : c'est le dossier à sauvegarder. Cette copie et le site privé sur claude.ai sont indépendants : un ajout fait dans l'un n'apparaît pas dans l'autre.
+Une copie en lecture seule est en ligne : https://aranedfrance.github.io/encyclopedie-montre/. Vos ajouts restent sur votre ordinateur : ils sont dans `ajouts/` : c'est le dossier à sauvegarder. Cette copie et le site privé sur claude.ai sont indépendants : un ajout fait dans l'un n'apparaît pas dans l'autre.
 
 Exemples de demandes à Claude Code :
 - « Cherche les montres équipées du Lorsa P 72 et ajoute celles qui ont une source. »
