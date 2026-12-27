@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Encyclopédie des mouvements</title>
+<meta name="claude:search" content="Encyclopédie de mouvements de montres historiques, en français, que son propriétaire enrichit lui-même. Liste année par année des mouvements avec les montres équipées ; chaque fiche a ses cotes, ses sources, un schéma d'assemblage et ses pièces, chaque pièce ses dimensions, sa matière et ses photos. Des formulaires ajoutent mouvements, montres et pièces. Bandeau rouge rubis avec un mouvement dessiné. Autres noms : base de calibres, movement database.">
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#170b10);--ink:light-dark(#1b1014,#f8eef1);--mut:light-dark(#665459,#c3adb4);--line:light-dark(#ddd2d5,#46303a);--soft:light-dark(#f6eff1,#26151c);--ruby:light-dark(#a50f3c,#ff7d9f);--band:light-dark(#a50f3c,#6d0a29);--steel:light-dark(#1f4bb8,#93b4ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Jost,"Century Gothic",system-ui,sans-serif;overflow-x:clip}
+.w{max-width:1240px;margin:auto;padding-inline:max(16px,3vw)}
+header{background:var(--band);color:#fff}
+header .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:28px;align-items:center;padding-block:26px}
+h1{font-size:clamp(34px,5vw,52px);line-height:1.05;font-weight:500;margin:0 0 14px;text-wrap:balance}
+header p{margin:0 0 10px;max-width:46ch}
+#mv{width:100%;max-width:520px;display:block;margin:auto}
+#mv a{cursor:pointer}#mv a:focus-visible{outline:none}#mv a:focus-visible .pt,#mv a:hover .pt{stroke:#fff;stroke-width:3}
+#mv text{font:600 13px Jost,sans-serif;fill:#1b1014;text-anchor:middle;pointer-events:none}
+nav{border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:2}
+nav .w{display:flex;gap:4px;overflow-x:auto}
+nav a{flex:none;padding:14px 12px 11px;color:var(--mut);text-decoration:none;border-bottom:3px solid transparent;font-weight:500}
+nav a[aria-current]{color:var(--ink);border-color:var(--ruby)}
+:focus-visible{outline:3px solid var(--steel);outline-offset:2px}
+a{color:var(--steel)}
+.f{display:flex;flex-wrap:wrap;gap:12px;padding-block:20px 6px}
+.f label{display:grid;gap:3px;font-size:15px;color:var(--mut);flex:1 1 160px}.f label:first-child{flex:2 1 250px}
+input,select{height:46px;width:100%;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--mut);border-radius:3px;padding:0 12px}
+button{font:inherit;cursor:pointer;color:inherit;background:none;border:1px solid var(--mut);border-radius:3px;min-height:46px;padding:0 16px}
+h2{font-size:30px;line-height:1.15;font-weight:500;margin:34px 0 6px}
+h3{font-size:21px;font-weight:600;margin:28px 0 4px}
+.cnt{color:var(--mut);margin:8px 0}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));column-gap:32px}
+.c{display:block;color:inherit;text-decoration:none;padding:13px 0;border-top:1px solid var(--line)}
+.c b{font-size:21px;font-weight:600;display:block;line-height:1.25}.c:hover b{color:var(--ruby)}
+.c span{display:block;font-size:15px;color:var(--mut)}.c .y{color:var(--ink)}
+.p{display:grid;grid-template-columns:64px minmax(0,1fr);gap:10px;padding:10px 0;border-top:1px solid var(--line);color:inherit;text-decoration:none}
+.p i{font-style:normal;font-weight:600;color:var(--ruby)}.p:hover b{color:var(--ruby)}.p b{font-weight:600}.p span{display:block;font-size:15px;color:var(--mut)}
+.dec{display:flex;flex-wrap:wrap;gap:4px 18px;padding:14px 0 4px}.dec a{padding:6px 0;font-weight:500}
+.an{display:grid;grid-template-columns:150px minmax(0,1fr);gap:0 24px;border-top:2px solid var(--ink);margin-top:30px;scroll-margin-top:52px}
+.an>h2{font-size:44px;line-height:1;margin:0;padding-top:14px;position:sticky;top:52px;align-self:start;font-variant-numeric:tabular-nums}.an>h2.s{font-size:24px;line-height:1.15}
+.l{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:4px 28px;padding:14px 0;border-top:1px solid var(--line)}.an>div>:first-child{border-top:0}
+.l a{color:inherit;text-decoration:none}.l a b{font-size:21px;font-weight:600;line-height:1.25;display:block}.l a:hover b{color:var(--ruby)}.l a span{display:block;font-size:15px;color:var(--mut)}
+.l ul,.mt{list-style:none;padding:0;margin:2px 0 0}.l li span,.mt span{color:var(--mut)}.mt li{border-top:1px solid var(--line);padding:8px 0}.l .x{margin:2px 0 0;color:var(--ruby)}
+.act{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}.act button{border-color:var(--steel);color:var(--steel);font-weight:500}
+.im{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px;margin:12px 0}.im figure{margin:0}.im img{width:100%;display:block;background:var(--soft)}.im button,.mt button{min-height:44px;padding:0 10px;border:0;color:var(--steel);text-decoration:underline}
+#fm{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px 20px}#fm label{display:grid;gap:3px;font-size:15px;color:var(--mut);align-content:start}#fm .w2{grid-column:1/-1}#fm textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--mut);border-radius:3px;padding:10px 12px;min-height:90px;width:100%}
+#fok{background:var(--band);color:#fff;border-color:var(--band)}.er{color:var(--ruby);margin:12px 0 0;min-height:1.5em}
+.ev{max-width:60ch;margin:0;padding:14px 0;color:var(--mut)}
+dialog{border:0;padding:0;background:var(--bg);color:var(--ink);width:min(900px,100vw - 20px);max-height:calc(100dvh - 20px);border-radius:4px;overflow:auto}
+dialog::backdrop{background:#1b1014c0}
+.hd{position:sticky;top:0;display:flex;gap:12px;align-items:start;background:var(--band);color:#fff;padding:16px 20px}
+.hd div{flex:1}.hd h2{margin:0;font-size:32px}.hd button{border-color:#fff}
+.bd{padding:18px 20px 28px}.bd>p{max-width:68ch}
+dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0 28px;margin:12px 0}
+dl div{border-top:1px solid var(--line);padding:8px 0}dt{font-size:15px;color:var(--mut)}dd{margin:0;font-weight:600}dd.x{font-weight:400;color:var(--ruby)}
+.nt{background:var(--soft);padding:12px 16px}
+ul{padding-left:20px}
+footer{background:var(--soft);margin-top:48px;padding-block:28px}footer p{max-width:72ch;margin:0 0 10px}
+[hidden]{display:none!important}
+@media(max-width:640px){header .w{grid-template-columns:minmax(0,1fr);gap:14px;padding-block:20px}#mv{max-width:330px}.an{grid-template-columns:minmax(0,1fr)}.an>h2{position:static;font-size:38px}.l{grid-template-columns:minmax(0,1fr)}.g{grid-template-columns:minmax(0,1fr)}}
+</style></head><body>
+<header><div class="w"><div><h1>Encyclopédie des mouvements</h1><p id="tot">Mouvements de montres historiques, année par année, avec les montres équipées.</p><p>Touchez une pièce du dessin pour savoir à quoi elle sert et quels calibres l'utilisent.</p></div>
+<svg id="mv" viewBox="0 0 520 480" role="group" aria-label="Schéma d'un mouvement mécanique, pièces numérotées"></svg></div></header>
+<nav aria-label="Vues"><div class="w"><a href="#annees">Année par année</a><a href="#calibres">Calibres</a><a href="#pieces">Pièces</a><a href="#methode">Méthode et manques</a></div></nav>
+<main class="w">
+<section id="v-annees"><div class="f"><label>Rechercher une montre, une marque ou un mouvement<input id="qa" type="search" placeholder="Nautic-Ski, Yema, Lorsa" autocomplete="off"></label><label>Pays<select id="pa"></select></label><label>Montres équipées<select id="mo"><option value="">Toutes les lignes</option><option value="1">Montre connue</option><option value="0">Montre à trouver</option></select></label></div><div class="act" id="an0" hidden><button data-f="cal">Ajouter un mouvement</button></div><p class="cnt" id="et" role="status"></p><div class="dec" id="dec" aria-label="Aller à une décennie" role="group"></div><p class="cnt" id="ca" role="status">Chargement des fiches…</p><p class="cnt">Chaque mouvement est rangé à sa première année connue. Une date approchée ou une simple période est écrite sous son nom.</p><div id="la"></div></section>
+<section id="v-calibres" hidden><div class="f"><label>Rechercher<input id="q" type="search" placeholder="238 A, Savoie, date" autocomplete="off"></label><label>Type<select id="typ"></select></label><label>Fabricant<select id="fab"></select></label><label>Trier par<select id="tri"><option value="y">Année de début</option><option value="n">Fabricant</option><option value="h">Épaisseur</option></select></label></div><p class="cnt" id="cc" role="status">Chargement des fiches…</p><div class="g" id="lc"></div></section>
+<section id="v-pieces" hidden><div class="f"><label>Rechercher une pièce<input id="qp" type="search" placeholder="121, bascule, date" autocomplete="off"></label></div><p class="cnt">Les numéros viennent des fiches de fournitures d'origine. Le même numéro désigne la même fonction chez Lip, France Ébauches, Jeambrun, Parrenin ou Esperanto. Il ne garantit pas que la pièce soit interchangeable d'un calibre à l'autre.</p><div id="lp"></div></section>
+<section id="v-methode" hidden><h2>Ce qui entre dans une fiche</h2><p>Chaque valeur renvoie à une source listée au bas de la fiche. Une valeur introuvable s'affiche « à trouver ». Deux sources qui se contredisent sont signalées toutes les deux. Les explications du rôle de chaque pièce sont rédigées pour cette encyclopédie et ne viennent pas des fiches.</p><h3>Fiches les plus incomplètes</h3><p class="cnt">Nombre de rubriques à trouver sur 9.</p><div class="g" id="lm"></div><h3>Calibres repérés, fiche à écrire</h3><p id="td"></p></section>
+</main>
+<footer><div class="w"><p>Sources principales : Inventaire du patrimoine de Bourgogne-Franche-Comté (dossiers de Laurent Poupard) et fiches techniques des fabricants qu'il met en ligne. Pour Lorsa, faute de fiches d'origine en ligne, les données viennent de 17jewels et du Watch Movements Archive, tenus par des passionnés. Les images de l'Inventaire sont soumises à autorisation : elles ne sont pas reprises ici, les fiches y renvoient par un lien.</p><p>Les textes des fiches techniques ont été lus sur des scans. Vérifiez le numéro d'une pièce sur la fiche d'origine avant de la commander.</p></div></footer>
+<dialog id="dg" aria-labelledby="dt"><div class="hd"><div><h2 id="dt"></h2><span id="ds"></span></div><button id="dx">Fermer</button></div><div class="bd" id="db"></div></dialog>
+<dialog id="fd" aria-labelledby="ft"><div class="hd"><div><h2 id="ft"></h2><span id="fs"></span></div><button id="fx">Annuler</button></div><div class="bd"><form id="fm" autocomplete="off"></form><p class="er" id="fe" role="alert"></p><div class="act"><button id="fok">Enregistrer</button><button id="fdel" hidden>Supprimer mon ajout</button></div></div></dialog>
+<input type="file" id="fi" accept="image/*" hidden>
+<script>
+{
+const $=i=>document.getElementById(i),E=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';'),nf=n=>n.toLocaleString('fr-FR',{maximumFractionDigits:2}),norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+const slug=n=>'piece-'+n.replace(/[./]/g,'-');
+// dessin
+const gear=(x,y,r,n,d=5)=>{let p='';for(let i=0;i<n*4;i++){const a=i/(n*4)*2*Math.PI,q=i%4<2?r:r-d;p+=(i?'L':'M')+(x+q*Math.cos(a)).toFixed(1)+' '+(y+q*Math.sin(a)).toFixed(1)}return p+'Z'};
+const ho=(x,y,r)=>[0,1,2,3].map(i=>{const a=i*Math.PI/2+.78;return `<circle cx="${(x+r*.52*Math.cos(a)).toFixed(1)}" cy="${(y+r*.52*Math.sin(a)).toFixed(1)}" r="${(r*.24).toFixed(1)}" fill="#c9ccd1"/>`}).join('');
+const R=(x,y)=>`<circle cx="${x}" cy="${y}" r="6" fill="#d4235c" stroke="#8d0b35"/>`;
+const A=(n,l,b,x,y)=>`<a href="#${slug(n)}" aria-label="${n}, ${l}">${b}<rect x="${x-19}" y="${y-10}" width="38" height="19" rx="3" fill="#fff"/><text x="${x}" y="${y+4}">${n}</text></a>`;
+const wh=(x,y,r,n)=>`<path class="pt" d="${gear(x,y,r,n)}" fill="url(#br)" stroke="#7d5a16"/>${ho(x,y,r)}${R(x,y)}`;
+let sp='';for(let i=0;i<=200;i++){const t=i/200*10*Math.PI,r=8+i*.17;sp+=(i?'L':'M')+(352+r*Math.cos(t)).toFixed(1)+' '+(335+r*Math.sin(t)).toFixed(1)}
+$('mv').innerHTML=`<defs><linearGradient id="br" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3d487"/><stop offset="1" stop-color="#c08d2c"/></linearGradient><linearGradient id="ni" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f5f7"/><stop offset="1" stop-color="#b4b8bf"/></linearGradient></defs>
+<circle cx="236" cy="246" r="226" fill="#0003"/>`+A('100','platine','<circle class="pt" cx="230" cy="238" r="226" fill="url(#ni)" stroke="#7b7f86"/>',230,446)
++A('401','tige de remontoir','<path class="pt" d="M404 232h92v12h-92z" fill="#8a9099" stroke="#4d5259"/><path d="M494 214h18v48h-18z" fill="url(#br)" stroke="#7d5a16"/>',474,204)
++A('407','pignon coulant',`<path class="pt" d="M386 221h24v34h-24z" fill="#9aa0a8" stroke="#4d5259"/><path d="M392 221v34M398 221v34M404 221v34" stroke="#4d5259"/>`,398,268)
++A('182','barillet',`<path class="pt" d="${gear(150,130,88,72)}" fill="url(#br)" stroke="#7d5a16"/><circle cx="150" cy="130" r="72" fill="#dcb255" stroke="#a07a28"/>`,96,176)
++A('415','rochet',`<path class="pt" d="${gear(150,130,46,36,6)}" fill="#a7adb5" stroke="#4d5259"/><path d="M142 122h16v16h-16z" fill="#4d5259"/>`,150,104)
++A('420','roue de couronne',`<path class="pt" d="${gear(300,92,44,34,6)}" fill="#a7adb5" stroke="#4d5259"/><circle cx="300" cy="92" r="12" fill="#e8eaed" stroke="#4d5259"/>`,300,64)
++A('201','roue de centre',wh(230,238,62,64),230,206)
++A('210','roue de moyenne',wh(138,290,50,56),112,290)
++A('220','roue de seconde',wh(180,376,46,60),180,404)
++A('705',"roue d'échappement",`<path class="pt" d="${gear(256,376,28,15,9)}" fill="#c3c7cd" stroke="#4d5259"/>${R(256,376)}`,256,416)
++A('710','ancre','<path class="pt" d="M282 350l16 14 6 22-9 2-7-15-14-10zM298 362l28-13 3 6-28 15z" fill="#8a9099" stroke="#3f444b"/>',300,416)
++A('721','balancier avec spiral',`<circle class="pt" cx="352" cy="335" r="66" fill="none" stroke="#7d5a16" stroke-width="13"/><circle cx="352" cy="335" r="66" fill="none" stroke="#e0b75a" stroke-width="9" pointer-events="all"/><path d="M290 335h124" stroke="#d5a94a" stroke-width="7"/><path d="${sp}" fill="none" stroke="#1f4bb8" stroke-width="1.8"/>${R(352,335)}`,352,286);
+let C=[],P=[],EV=[],TD=[];const bi={},pi={};
+const RUB=[['d','Diamètre',c=>c.d?nf(c.d)+' mm':c.dim],['h','Épaisseur',c=>c.h&&nf(c.h)+' mm'],['f','Cadence',c=>c.f?nf(c.f)+' alternances/h':c.hz&&nf(c.hz)+' Hz'],['r','Rubis',c=>c.r],['pr','Réserve de marche',c=>c.pr&&c.pr+' h'],['fn','Fonctions',c=>c.fn],['ech','Échappement',c=>c.ech],['an','Années',c=>c.an],['p','Liste des pièces',c=>c.p&&c.p.length+' références']];
+const nap=(c,k)=>(k=='pr'&&!['Automatique','Remontage manuel'].includes(c.typ))||(k=='ech'&&/Quartz|Diapason/.test(c.typ));
+const manq=c=>RUB.filter(([k,,g])=>!nap(c,k)&&!g(c)).length;
+const card=(c,x)=>`<a class="c" href="#${c.id}"><b>${E(c.nom)}</b><span>${E(c.fab)}, ${E(c.lieu||c.pays)}</span><span class="y">${E(c.an||'Années à trouver')}</span><span>${E(x||[c.typ,c.d?nf(c.d)+' mm':c.dim,c.h&&'épaisseur '+nf(c.h)].filter(Boolean).join(', '))}</span></a>`;
+const prow=(p)=>`<a class="p" href="#${slug(p.n)}"><i>${E(p.n)}</i><div><b>${E(p.nom)}</b><span>${E(p.role)}</span></div></a>`;
+function lc(){const q=norm($('q').value).split(/\s+/).filter(Boolean),t=$('typ').value,f=$('fab').value,s=$('tri').value;
+ const r=C.filter(c=>(!t||c.typ==t)&&(!f||c.fab==f)&&q.every(w=>c.k.includes(w))).sort((a,b)=>s=='h'?(a.h||99)-(b.h||99):s=='n'?a.fab.localeCompare(b.fab,'fr')||a.nom.localeCompare(b.nom,'fr',{numeric:true}):(a.y0||a.y1||9999)-(b.y0||b.y1||9999));
+ $('cc').textContent=r.length?r.length+(r.length>1?' calibres':' calibre'):'Aucun calibre trouvé. Retirez un filtre ou essayez une autre référence.';$('lc').innerHTML=r.map(c=>card(c)).join('')}
+function lp(){const q=norm($('qp').value);let h='',g='';const r=P.filter(p=>p.k.includes(q));for(const p of r){if(p.g!=g){h+=(g?'</div>':'')+`<h3>${E(p.g)}</h3><div class="g">`;g=p.g}h+=prow(p)}$('lp').innerHTML=h?h+'</div>':'<p>Aucune pièce trouvée.</p>'}
+const mw=m=>`${E(m[0])}${m[1]?` <span>(${E(m[1][0].toLowerCase()+m[1].slice(1))})</span>`:''}`;
+const lig=c=>`<div class="l"><a href="#${c.id}"><b>${E(c.fab.split(',')[0].replace(/ puis .*/,''))} ${E(c.nom)}</b><span>${E(c.an||'Années à trouver')}</span><span>${E(c.typ)}, ${E(c.lieu||c.pays)}</span></a>${c.m?`<ul>${c.m.map(m=>`<li>${mw(m)}</li>`).join('')}</ul>`:'<p class="x">Montre à trouver</p>'}</div>`;
+function la(){const q=norm($('qa').value).split(/\s+/).filter(Boolean),p=$('pa').value,m=$('mo').value,r=C.filter(c=>(!p||c.pays==p)&&(!m||!!c.m==(m=='1'))&&q.every(w=>c.k.includes(w))),libre=!q.length&&!p&&!m;
+ const ys=[...new Set([...r.map(c=>c.y0),...(libre?EV.map(e=>e.y):[])])].filter(Boolean).sort((a,b)=>a-b),sd=r.filter(c=>!c.y0);
+ $('ca').textContent=r.length?`${r.length>1?r.length+' mouvements':'1 mouvement'}, dont ${r.filter(c=>c.m).length} avec au moins une montre connue`:'Rien trouvé. Retirez un filtre ou essayez un autre nom.';
+ $('dec').innerHTML=[...new Set(ys.map(y=>y-y%10))].map(d=>`<a href="#annees" data-a="a${ys.find(y=>y>=d)}">${d}</a>`).join('')+(sd.length?'<a href="#annees" data-a="a0">Début à trouver</a>':'');
+ $('la').innerHTML=ys.map(y=>`<div class="an" id="a${y}"><h2>${y}</h2><div>${(libre?EV:[]).filter(e=>e.y==y).map(e=>`<p class="ev">${E(e.t)}.${e.u?` <a href="${E(e.u)}" target="_blank" rel="noopener">Source</a>`:''}</p>`).join('')}${r.filter(c=>c.y0==y).map(lig).join('')}</div></div>`).join('')+(sd.length?`<div class="an" id="a0"><h2 class="s">Début à trouver</h2><div>${sd.map(lig).join('')}</div></div>`:'')}
+let garde=0;function show(t,s,b){const y=$('dg').scrollTop;$('dt').textContent=t;$('ds').textContent=s;$('db').innerHTML=b;if(!$('dg').open)$('dg').showModal();$('dg').scrollTop=garde?y:0;garde=0}
+// cotes d'une pièce dans un mouvement
+const mm=v=>/\d$/.test(v)?v+' mm':v,CO=[['D','Diamètre',mm],['T','Diamètre du trou',mm],['H','Hauteur',mm],['E','Épaisseur',mm],['L','Longueur',mm],['F','Diamètre du filetage',mm],['Z','Nombre de dents',v=>v],['B','Cotes de la pierre, code de la fiche',v=>v],['M','Matière',v=>v]];
+const res=q=>CO.filter(([k])=>q&&q[k]).map(([k,l,g])=>l.split(',')[0].toLowerCase()+' '+g(q[k])).join(', ');
+const pg=(c,n)=>c.id+'--'+slug(n),bt=(f,a,t)=>pret?`<button data-f="${f}" data-a="${E(a)}">${t}</button>`:'';
+const im=(l,ch)=>l&&l.length?`<div class="im">${l.map(i=>`<figure><a href="/_blob/${E(i)}" target="_blank" rel="noopener"><img src="/_blob/${E(i)}" alt="Image ajoutée" loading="lazy"></a>${pret?`<button data-f="rimg" data-a="${E(ch+'|'+i)}">Retirer</button>`:''}</figure>`).join('')}</div>`:'';
+const src=(t,u)=>/^https:\/\//.test(u||'')?`<a href="${E(u)}" target="_blank" rel="noopener">${E(t||u)}</a>`:E(t||'');
+const pl=(c,p)=>{const s=res((c.q||{})[p.n]);return `<a class="p" href="#${pg(c,p.n)}"><i>${E(p.n)}</i><div><b>${E(((c.q||{})[p.n]||{}).nom||p.nom)}</b><span>${E(s||p.role)}</span></div></a>`};
+function fc(c){const ps=(c.p||[]).map(n=>pi[n]),gs=[...new Set(ps.map(p=>p.g))],nq=ps.filter(p=>res((c.q||{})[p.n])).length;
+ show(c.nom,c.fab+', '+(c.lieu||c.pays),`${c.hist?`<p>${E(c.hist)}</p>`:''}<dl>${[['ty','Type',x=>x.typ],...RUB,...(c.lig?[['l','Taille en lignes',x=>x.lig]]:[]),...(c.choc?[['ch','Antichoc',x=>x.choc]]:[])].filter(([k])=>!nap(c,k)).map(([k,l,g])=>{const v=g(c);return `<div><dt>${l}</dt><dd${v?'':' class="x"'}>${E(v||'À trouver')}</dd></div>`}).join('')}</dl><div class="act">${bt('cal',c.id,'Modifier la fiche')}</div>${c.note?`<p class="nt">${E(c.note)}</p>`:''}
+ <h3>Montres équipées</h3>${c.m?`<ul class="mt">${c.m.map(m=>`<li>${mw(m)}${m[2]||m[3]?'. '+src(m[2],m[3]):''}${m[4]?bt('mon',c.id+'|'+m[4],'Modifier'):''}</li>`).join('')}</ul>`:'<p>Aucune montre sourcée pour le moment.</p>'}<div class="act">${bt('mon',c.id,'Ajouter une montre')}</div>
+ <h3>Schéma d'assemblage</h3>${im(c.img,'calibres/'+c.id)||'<p>Schéma à trouver.</p>'}<div class="act">${bt('img','calibres/'+c.id,'Ajouter une image')}</div>
+ <h3>Pièces</h3><p>${ps.length?`${ps.length} pièces, dont ${nq} avec au moins une cote. Touchez une pièce pour voir ses dimensions dans ce mouvement.`:'Liste des pièces à trouver.'}</p><div class="act">${bt('pie',c.id,'Ajouter une pièce')}</div>
+ ${gs.map(g=>`<h3>${E(g)}</h3><div class="g">${ps.filter(p=>p.g==g).map(p=>pl(c,p)).join('')}</div>`).join('')}<h3>Sources</h3><ul>${c.src.map(([t,u])=>`<li>${src(t,u)}</li>`).join('')||'<li>À trouver</li>'}</ul>`)}
+function fcp(c,p){const q=(c.q||{})[p.n]||{},u=U.pieces[cle(c.id,p.n)],n=C.filter(x=>(x.p||[]).includes(p.n)).length-1;
+ show(q.nom||p.nom,'Pièce n° '+p.n+' du '+c.fab.replace(/ puis .*/,'')+' '+c.nom,`<p><a href="#${c.id}">Retour à la fiche ${E(c.nom)}</a></p><p>${E(p.role)}</p><dl>${CO.filter(([k])=>q[k]||'DEM'.includes(k)).map(([k,l,g])=>`<div><dt>${l}</dt><dd${q[k]?'':' class="x"'}>${E(q[k]?g(q[k]):'À trouver')}</dd></div>`).join('')}</dl>${q.note?`<p class="nt">${E(q.note)}</p>`:''}<div class="act">${bt('pie',c.id+'|'+p.n,'Modifier cette pièce')}</div>
+ <h3>Images</h3>${im(u&&u.img,'pieces/'+cle(c.id,p.n))||'<p>Aucune image pour le moment.</p>'}<div class="act">${bt('img','pieces/'+cle(c.id,p.n)+'|'+c.id+'|'+p.n,'Ajouter une image')}</div>
+ <h3>Source des cotes</h3><p>${q.src?src(q.src,q.url):res(q)?'Fiche technique citée dans la fiche du mouvement.':'À trouver'}</p><p><a href="#${slug(p.n)}">${n>0?`Voir cette pièce dans ${n} autre${n>1?'s':''} mouvement${n>1?'s':''}`:'Voir la fiche générale de la pièce'}</a></p>`)}
+function fp(p){const r=C.filter(c=>(c.p||[]).includes(p.n));show(p.nom,'Pièce n° '+p.n+', '+p.g.toLowerCase(),`<p>${E(p.role)}</p><h3>${r.length>1?r.length+' mouvements la mentionnent':'Un mouvement la mentionne'}</h3><p>Même numéro, même fonction : cela ne prouve pas que la pièce soit interchangeable entre ces mouvements.</p>${r.sort((a,b)=>(a.y0||9999)-(b.y0||9999)).map(c=>lig(c).replace(/<\/div>$/,`<p style="margin:0;grid-column:1/-1"><a style="color:var(--steel);text-decoration:underline" href="#${pg(c,p.n)}">${E(res((c.q||{})[p.n])||'Cotes à trouver')}</a></p></div>`)).join('')}`)}
+let vue='annees';
+function go(){const h=location.hash.slice(1)||'annees',p=P.find(p=>slug(p.n)==h);if(h.includes('--')){const [a,b]=h.split('--'),q=P.find(p=>slug(p.n)==b);if(bi[a]&&q)return fcp(bi[a],q)}if(bi[h])return fc(bi[h]);if(p)return fp(p);if($('dg').open)$('dg').close()
+ if($('v-'+h))vue=h;for(const v of ['annees','calibres','pieces','methode'])$('v-'+v).hidden=v!=vue;document.querySelectorAll('nav a').forEach(a=>a.hash=='#'+vue?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'))}
+const fermer=()=>{if($('dg').open)$('dg').close();const h=location.hash.slice(1);if(bi[h]||/^piece-|--/.test(h)){const y=scrollY;location.hash=vue;requestAnimationFrame(()=>scrollTo(0,y))}};
+$('dg').addEventListener('close',()=>{if(!$('dg').open)fermer()});$('dx').onclick=fermer;$('dg').onclick=e=>{if(e.target==$('dg'))fermer()};
+for(const i of ['q','typ','fab','tri'])$(i).addEventListener('input',lc);$('qp').addEventListener('input',lp);
+for(const i of ['qa','pa','mo'])$(i).addEventListener('input',la);$('dec').onclick=e=>{const a=e.target.closest('a');if(a){e.preventDefault();$(a.dataset.a).scrollIntoView()}};
+// ajouts personnels : gardés dans la base du site, fusionnés avec les fiches de départ
+let B=[],BP=[],pret=false,db=null,as=null;const U={calibres:{},montres:{},pieces:{}};
+const cle=(c,n)=>c+'~'+n.replace(/\//g,'_'),num=v=>{const s=String(v).replace(/\s/g,'').replace(',','.');return /^\d+(\.\d+)?$/.test(s)?+s:null};
+const CH=[['nom','Nom du calibre'],['fab','Fabricant'],['pays','Pays'],['typ','Type'],['y0','Première année','n'],['y1','Dernière année','n'],['an','Dates en toutes lettres'],['lig','Taille en lignes'],['d','Diamètre en mm','n'],['h','Épaisseur en mm','n'],['f','Alternances par heure','n'],['r','Rubis'],['pr','Réserve de marche en heures','n'],['ech','Échappement'],['choc','Antichoc'],['fn','Fonctions','l'],['hist','Histoire et remarques','l'],['srct','Source'],['srcu','Lien de la source (https://…)']];
+function fusion(){
+ C=B.map(x=>({...x,m:[...(x.m||[])],p:[...(x.p||[])],q:{...(x.q||{})},src:[...x.src]}));P=[...BP];
+ for(const [id,d] of Object.entries(U.calibres)){let x=C.find(c=>c.id==id);if(!x){if(!d.nom)continue;x={id,fab:'Fabricant à trouver',pays:'Pays à trouver',typ:'Type à trouver',m:[],p:[],q:{},src:[]};C.push(x)}
+  for(const [k] of CH)if(d[k]!=null&&d[k]!==''&&!k.startsWith('src'))x[k]=d[k];
+  if((d.y0||d.y1)&&!d.an)x.an=d.y0&&d.y1?`${d.y0} à ${d.y1}`:d.y0?`À partir de ${d.y0}`:`Jusqu'en ${d.y1}`;
+  if(d.srct||d.srcu)x.src.push([d.srct||d.srcu,d.srcu||'']);x.img=d.img}
+ const par=Object.fromEntries(C.map(c=>[c.id,c])),con=new Set(P.map(p=>p.n));
+ for(const [id,d] of Object.entries(U.montres))par[d.cal]?.m.push([d.nom,d.an||'',d.src||'',d.url||'',id]);
+ for(const d of Object.values(U.pieces)){const x=par[d.cal];if(!x)continue;if(!x.p.includes(d.n))x.p.push(d.n);const q={...(x.q[d.n]||{})};for(const [k,v] of Object.entries(d))if(v&&!['cal','n','img'].includes(k))q[k]=v;x.q[d.n]=q;
+  if(!con.has(d.n)){con.add(d.n);P.push({n:d.n,nom:d.nom||'Pièce sans nom',role:'Pièce que vous avez ajoutée.',g:'Pièces ajoutées'})}}
+ for(const k in bi)delete bi[k];for(const k in pi)delete pi[k];
+ for(const x of C){if(!x.m.length)delete x.m;if(!x.p.length)delete x.p;bi[x.id]=x;x.k=norm([x.nom,x.nom.replace(/\s/g,''),x.fab,x.pays,x.lieu||'',x.typ,x.fn,x.hist,x.an,...(x.m||[]).flatMap(m=>m.slice(0,2))].join(' '))}
+ for(const x of P){pi[x.n]=x;x.k=norm(x.n+' '+x.nom+' '+x.role)}
+ $('tot').textContent=`${C.length} mouvements de montres historiques, année par année, et ${C.reduce((s,x)=>s+(x.m||[]).length,0)} montres ou marques qu'ils ont équipées.`;
+ for(const [i,k] of [['typ','typ'],['fab','fab'],['pa','pays']]){const v=$(i).value;$(i).innerHTML='<option value="">Tous</option>'+[...new Set(C.map(x=>x[k]))].sort((a,b)=>a.localeCompare(b,'fr')).map(o=>`<option>${E(o)}</option>`).join('');$(i).value=v;if($(i).selectedIndex<0)$(i).value=''}
+ $('lm').innerHTML=[...C].sort((a,b)=>manq(b)-manq(a)).slice(0,12).map(c=>card(c,manq(c)+' à trouver')).join('');$('an0').hidden=!pret;
+ la();lc();lp();if($('dg').open||location.hash.length>1){garde=$('dg').open;go();garde=0}}
+// formulaires
+let F=null;const PF=[['n','Numéro de fourniture (vide si inconnu)'],['nom','Nom de la pièce'],...CO.map(([k,l,g])=>[k,g==mm?l+' en mm':l]),['src','Source'],['url','Lien de la source (https://…)'],['note','Remarques','l']];
+function ouvre(t,a,val){const [c,x]=(a||'').split('|'),m=bi[c];let ch,v={},ti,so=m?m.fab.replace(/ puis .*/,'')+' '+m.nom:'',del=0;
+ if(t=='cal'){ch=CH;v=m?{...m,...(U.calibres[c]||{})}:{pays:'France'};ti=m?'Modifier la fiche':'Ajouter un mouvement';del=!!U.calibres[c]}
+ if(t=='mon'){ch=[['nom','Montre : marque, modèle, référence'],['an','Année ou période'],['src','Source'],['url','Lien de la source (https://…)']];v=U.montres[x]||{};ti=x?'Modifier la montre':'Ajouter une montre';del=!!x}
+ if(t=='pie'){ch=PF;v=x?{nom:pi[x]?.nom,...((m.q||{})[x]||{}),n:x}:{};ti=x?'Modifier la pièce':'Ajouter une pièce';del=!!(x&&U.pieces[cle(c,x)])}
+ F={t,a,c,x,ch,v0:v};if(val)v=val;$('ft').textContent=ti;$('fs').textContent=so;$('fe').textContent='';$('fdel').hidden=!del;$('fdel').textContent='Supprimer mon ajout';delete $('fdel').dataset.ok;
+ $('fm').innerHTML=ch.map(([k,l,o])=>`<label${o=='l'?' class="w2"':''}>${E(l)}${o=='l'?`<textarea id="f-${k}">${E(v[k]??'')}</textarea>`:k=='typ'?`<select id="f-typ"><option></option>${['Remontage manuel','Automatique','Électromécanique','Diapason','Quartz'].map(o=>`<option${o==v.typ?' selected':''}>${o}</option>`).join('')}</select>`:`<input id="f-${k}"${o=='n'?' inputmode="decimal"':''} value="${E(o=='n'&&v[k]!=null?String(v[k]).replace('.',','):v[k]??'')}"${k=='n'&&x?' readonly':''}>`}</label>`).join('');
+ if(!$('fd').open)$('fd').showModal()}
+const lire=()=>Object.fromEntries(F.ch.map(([k])=>[k,$('f-'+k).value.trim()]));
+const pb=e=>{console.error(e);return e&&e.code=='quota_exceeded'?"L'espace du site est plein.":"L'enregistrement n'a pas abouti. Vérifiez la connexion, puis réessayez."};
+async function garder(){if(!F||$('fok').disabled)return;const v=lire(),o={},er=t=>$('fe').textContent=t;
+ for(const [k,l,t] of F.ch){if(t=='n'&&v[k]&&num(v[k])==null)return er(`« ${l} » attend un nombre.`);if((k=='url'||k=='srcu')&&v[k]&&!v[k].startsWith('https://'))return er('Le lien doit commencer par https://')}
+ if(F.t!='pie'&&!v.nom)return er('Indiquez au moins le nom.');if(F.t=='pie'&&!v.n&&!v.nom)return er('Indiquez au moins le numéro ou le nom de la pièce.');
+ let ch;if(F.t=='cal'){const base=B.find(b=>b.id==F.c)||{},anc=U.calibres[F.c]||{};for(const [k,,t] of CH){const x=v[k]&&t=='n'?num(v[k]):v[k];if(x!==''&&x!==base[k])o[k]=x}if(anc.img)o.img=anc.img;ch='calibres/'+(F.c||'u-'+(norm(v.nom).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,40)||'x')+'-'+Date.now().toString(36))}
+ if(F.t=='mon'){for(const k in v)if(v[k])o[k]=v[k];o.cal=F.c;ch='montres/'+(F.x||Date.now().toString(36)+Math.random().toString(36).slice(2,6))}
+ if(F.t=='pie'){const n=v.n||'A'+Date.now().toString(36).slice(-5);if(!/^[A-Za-z0-9][A-Za-z0-9.\/-]*$/.test(n)||n.includes('--'))return er('Le numéro accepte des chiffres, des lettres, un point, une barre ou un tiret.');
+  if(!F.x&&(bi[F.c].p||[]).includes(n))return er('Cette pièce est déjà dans la liste. Ouvrez-la pour la modifier.');
+  const base=((B.find(b=>b.id==F.c)||{}).q||{})[n]||{},bn=BP.find(p=>p.n==n);for(const k in v)if(v[k]&&v[k]!==base[k]&&!(k=='nom'&&bn&&bn.nom==v[k]))o[k]=v[k];o.n=n;o.cal=F.c;const anc=U.pieces[cle(F.c,n)];if(anc&&anc.img)o.img=anc.img;ch='pieces/'+cle(F.c,n)}
+ $('fok').disabled=true;er('Enregistrement…');try{await db.doc(ch).set(o);const t=F.t;F=null;$('fd').close();if(t=='cal')location.hash=ch.slice(9)}catch(e){er(pb(e))}$('fok').disabled=false}
+async function oter(){if(!F)return;const b=$('fdel');if(!b.dataset.ok){b.dataset.ok=1;b.textContent='Confirmer la suppression';return}
+ const ch=F.t=='cal'?'calibres/'+F.c:F.t=='mon'?'montres/'+F.x:'pieces/'+cle(F.c,F.x);try{await db.doc(ch).delete();F=null;$('fd').close()}catch(e){$('fe').textContent=pb(e)}}
+// images : réduites avant l'envoi si elles sont lourdes
+async function leger(f){if(f.size<1.5e6||!/jpeg|png|webp/.test(f.type))return f;const b=await createImageBitmap(f),k=Math.min(1,2200/Math.max(b.width,b.height)),v=document.createElement('canvas');v.width=b.width*k;v.height=b.height*k;v.getContext('2d').drawImage(b,0,0,v.width,v.height);return new Promise(r=>v.toBlob(x=>r(x||f),'image/jpeg',.88))}
+let ou='';const dit=t=>$('db').querySelectorAll('[data-f=img]').forEach(b=>b.textContent=t);
+$('fi').onchange=async()=>{const f=$('fi').files[0],[ch,c,n]=ou.split('|');$('fi').value='';if(!f)return;if(!as){dit("L'envoi d'images n'est pas disponible ici");return}dit('Envoi en cours…');
+ try{const r=await as.upload(await leger(f)),[k,id]=ch.split(/\/(.*)/),d=U[k][id];await db.doc(ch).set({...(d||(k=='pieces'?{cal:c,n}:{})),img:[...((d&&d.img)||[]),r.id]})}catch(e){console.error(e);dit("L'image n'est pas passée, réessayez")}};
+async function sansImage(b,a){if(!b.dataset.ok){b.dataset.ok=1;b.textContent='Confirmer le retrait';return}const [ch,i]=a.split('|'),[k,id]=ch.split(/\/(.*)/),d=U[k][id];try{await db.doc(ch).set({...d,img:d.img.filter(x=>x!=i)});if(as)as.delete(i).catch(()=>{})}catch(e){b.textContent='Échec, réessayez';console.error(e)}}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-f]');if(!b||!pret)return;const {f,a}=b.dataset;if(f=='img'){ou=a;$('fi').click()}else if(f=='rimg')sansImage(b,a);else ouvre(f,a)});
+$('fx').onclick=()=>{F=null;$('fd').close()};$('fd').addEventListener('cancel',()=>F=null);$('fok').onclick=garder;$('fdel').onclick=oter;$('fm').onsubmit=e=>{e.preventDefault();garder()};
+async function brancher(){const et=t=>$('et').textContent=t,to=setTimeout(()=>et("Vos ajouts ne sont pas encore joignables. Les fiches de départ restent consultables."),10000);db=await window.claude?.use?.('db')||null;if(!db){clearTimeout(to);et("L'ajout d'informations n'est pas disponible dans cette vue.");return}
+ as=await window.claude.use('assets').catch(()=>null);const vus=new Set;
+ for(const k of Object.keys(U))db.collection(k).onSnapshot(s=>{U[k]=Object.fromEntries(s.docs.map(d=>[d.id,d.data()]));if(!s.metadata.fromCache)vus.add(k);if(vus.size==3&&!pret){pret=true;clearTimeout(to);et('')}fusion();
+  if(pret&&attente){const w=attente;attente=null;if(!w.a||bi[w.a.split('|')[0]])ouvre(w.t,w.a,w.v)}},e=>{console.error(e);pret=false;clearTimeout(to);et("La liaison avec vos ajouts est coupée. Rechargez la page pour les modifier.");fusion()})}
+let attente=null;window.claude?.hot?.snapshot(()=>F?{t:F.t,a:F.a,v:lire()}:null);window.claude?.hot?.ready?.(d=>{if(d&&d.t)attente=d});
+Promise.all(['calibres','pieces','reperes'].map(f=>fetch(f+'.json').then(r=>{if(!r.ok)throw r.status;return r.json()}))).then(([c,p,e])=>{B=c;BP=p;EV=e.filter(x=>x.y);TD=e.filter(x=>x.todo);$('td').textContent=TD.map(x=>x.todo).join(', ')+'.';
+ fusion();addEventListener('hashchange',go);go();brancher()}).catch(e=>{$('ca').textContent=$('cc').textContent='Les fiches ne se sont pas chargées. Rechargez la page.';console.error(e)});
+}
+</script></body></html>
